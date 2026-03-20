@@ -204,3 +204,32 @@ In addition, all dependency point
   - `FunctionalTests`
   - `IntegrationTests`
   - `UnitTests`
+  
+## Demo
+
+### Install the template
+
+- Execute the command `dotnet new install Ardalis.CleanArchitecture.Template`
+
+### What happens if I have a dash in my created solution name
+
+- Remember
+  - Do not include dashes, `-`, in your solution name.
+  - The `dotnet` command will "work", but the created solution 
+  **will not build**
+
+### Create a new solution
+
+- `dotnet new clean-arch -o CJLEnterprises.Demo`
+
+### Run the tests
+
+- `dotnet test`
+
+This command eventually worked, but I needed to install 
+
+- .NET 7 runtime
+- .NET 7 SDK
+
+(I may have only needed the SDK.)
+
