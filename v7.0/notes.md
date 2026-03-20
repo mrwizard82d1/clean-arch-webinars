@@ -140,3 +140,32 @@ In addition, all dependency point
       - Search for "Ardalis.Clean.Architecture.Template"
       - Select appropriate package in returned list
       - Review versions
+
+## Install the template via dotnet CLI
+
+- For the latest, template 
+  - `dotnet new install Ardalis.CleanArchitecuture.Template`
+- For a specific version of the template (v7.1.0, for example)
+  - `dotnet new install Ardalis.CleanArchitecuture.Template::7.1.0`
+- To the available versions
+  - Navigate to NuGet
+  - Search for "Ardalis.Clean.Architecture.Template"
+  - Review available versions (you may need to navigate to other pages)
+  - Select appropriate package in returned list
+- Confirm the correct version of the template is installed by
+  - `dotnet new list`
+    - This command does not acttually display versions
+      - To display **installed versions**, run
+        - `dotnet new uninstall`
+
+## Using the template
+
+- Create a solution from the installed template by executing:
+  - `dotnet new clean-arch -o "Generated"`
+    - BEWARE!
+      - Including dashes (`-`) in the solution name will produce
+        "odd errors" typically after the installation
+- Restore the dependencies
+  - `cd Generated`
+  - `dotnet restore`
+    

@@ -1,0 +1,2 @@
+# Ignore downloaded JavaScript packages
+**/wwwroot/*
