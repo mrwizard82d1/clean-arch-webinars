@@ -129,6 +129,9 @@ In addition, all dependency point
 - Download the source from GitHub
 
 - Common tasks
+  - Lists all templates
+    - `dotnet new list`
+    - Optionally pipe this output into `less` or `page`
   - Lists all currently installed templates
     - `dotnet new uninstall`
   - Install latest
@@ -137,9 +140,30 @@ In addition, all dependency point
     - `dotnet new install Ardalis.CleanArchitecuture.Template::7.1.0`
     - To find available versions
       - Navigate to NuGet
-      - Search for "Ardalis.Clean.Architecture.Template"
+      - Search for "Ardalis.CleanArchitecture.Template"
       - Select appropriate package in returned list
       - Review versions
+      
+- Variations for the minimal clean architecture template
+  - Lists all templates
+    - `dotnet new list`
+    - Optionally pipe this output into `less` or `page`
+  - Lists all currently installed templates
+    - `dotnet new uninstall`
+  - Install latest
+    - `dotnet new install Ardalis.MinimalClean.Template`
+  - Install specific version
+    - `dotnet new install Ardalis.MinimalClean.Template::1.0.1`
+    - To find available versions
+      - Navigate to NuGet
+      - Search for "Ardalis.MinimalClean.Template"
+      - Select appropriate package in returned list
+      - Review versions
+  - BEWARE
+    - The minimal clean template seems to have only been available 
+    corresponding to version 11.0.0 of the full clean architecture 
+    template; that is, the earliest version seems to have been 
+    released approximately in 2025-11.
 
 ## Install the template via dotnet CLI
 
@@ -168,4 +192,15 @@ In addition, all dependency point
 - Restore the dependencies
   - `cd Generated`
   - `dotnet restore`
-    
+
+## What's included
+
+- `src`
+  - `Core`
+  - `Infrastructure`
+  - `SharedKernel`
+  - `Web`
+- `test`
+  - `FunctionalTests`
+  - `IntegrationTests`
+  - `UnitTests`
